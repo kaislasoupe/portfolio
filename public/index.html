@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio — Kaïs Marconi</title>
+  <meta name="description" content="Portfolio professionnel — Smart & Green Building">
+  <link rel="icon" href="/favicon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    try {
+      const t = localStorage.getItem("theme") ||
+        (matchMedia("(prefers-color-scheme: dark)").matches ? "sombre" : "clair");
+      document.documentElement.dataset.theme = t;
+    } catch {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#app">Aller au contenu</a>
+  <header class="nav">
+    <div class="container nav-in">
+      <a class="logo" href="/" data-link id="logo">Portfolio</a>
+      <nav aria-label="Navigation principale">
+        <a href="/" data-link>Accueil</a>
+        <a href="/projets" data-link>Projets</a>
+        <a href="/competences" data-link>Compétences</a>
+        <a href="/a-propos" data-link>À propos</a>
+      </nav>
+      <button id="theme" class="icon-btn" aria-label="Changer de thème">☾</button>
+    </div>
+  </header>
+  <main class="container" id="app" aria-live="polite"></main>
+  <footer class="footer"><div class="container" id="footer"></div></footer>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "nom": "Kaïs Marconi",
+  "titre": "Alternant en informatique domotique / immotique — Master Smart & Green Building",
+  "accroche": "Déterminé, sérieux et autonome, je conçois et mets en service des systèmes de contrôle d'accès, de vidéosurveillance et d'interphonie, et je me spécialise dans le bâtiment intelligent.",
+  "cv": "/cv-kais-marconi.pdf",
+  "email": "kaismarconi2004@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/ka%C3%AFs-marconi-99b157250/",
+  "github": "",
+  "apropos": [
+    "Alternant depuis 2022 chez IMTECH Engineering, je suis technicien contrôle d'accès, vidéosurveillance et interphonie : installation, programmation et mise en service de systèmes sur des sites tertiaires.",
+    "Après un Bac Pro Systèmes Numériques, un BTS Électrotechnique et une Licence domotique, je prépare le Master Smart & Green Building à l'ESIEE-IT (2025-2027) pour passer du terrain à l'ingénierie du bâtiment connecté."
+  ],
+  "langues": [{ "langue": "Anglais", "niveau": "A2 (élémentaire)" }, { "langue": "Français", "niveau": "langue maternelle" }],
+  "interets": ["Musculation", "Marche", "Voyages : Espagne, Irlande, îles grecques, Corse", "Rigoureux · Polyvalent · Ponctuel"]
+}

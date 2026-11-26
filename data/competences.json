@@ -1,0 +1,11 @@
+[
+  { "groupe": "Maîtrisées", "items": [
+    { "nom": "Excel", "niveau": 3 }, { "nom": "Arduino", "niveau": 3 },
+    { "nom": "ETS5 (KNX)", "niveau": 3 }, { "nom": "Relation client", "niveau": 3 } ] },
+  { "groupe": "En cours / à venir", "items": [
+    { "nom": "Python", "niveau": 1 }, { "nom": "C / C++", "niveau": 1 },
+    { "nom": "Building Information Modeling (BIM)", "niveau": 1 }, { "nom": "Gestion d'équipes", "niveau": 1 },
+    { "nom": "JavaScript / React / Node.js", "niveau": 1 } ] },
+  { "groupe": "Terrain", "items": [
+    { "nom": "Contrôle d'accès", "niveau": 3 }, { "nom": "Vidéosurveillance", "niveau": 3 }, { "nom": "Interphonie", "niveau": 3 } ] }
+]

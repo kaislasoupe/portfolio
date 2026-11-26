@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "societe-generale",
+    "titre": "Contrôle d'accès & anti-intrusion — Société Générale",
+    "annee": 2024,
+    "resume": "Installation de contrôle d'accès et de systèmes anti-intrusion pour le groupe Société Générale (Paris).",
+    "tags": [
+      "Contrôle d'accès",
+      "Sûreté"
+    ],
+    "technos": [
+      "Contrôle d'accès",
+      "Anti-intrusion"
+    ],
+    "contexte": "Chantier sur un site du groupe Société Générale (75), avec plusieurs corps de métier.",
+    "realisations": [
+      "Installation du contrôle d'accès et des systèmes anti-intrusion",
+      "Gestion d'équipe sur le chantier",
+      "Coordination avec plusieurs corps de métier"
+    ],
+    "resultat": "Chantier mené avec gestion d'équipe et coordination multi-métiers.",
+    "image": "/images/projets/societe-generale.svg",
+    "imageAlt": "Illustration du projet : Contrôle d'accès & anti-intrusion — Société Générale"
+  },
+  {
+    "slug": "cite-numerique-blois",
+    "titre": "Welcom'R — Cité du Numérique de Blois",
+    "annee": 2025,
+    "resume": "Installation d'un système de contrôle d'accès Welcom'R pour la Cité du Numérique à Blois.",
+    "tags": [
+      "Contrôle d'accès",
+      "Relation client"
+    ],
+    "technos": [
+      "Welcom'R",
+      "Contrôle d'accès"
+    ],
+    "contexte": "Équipement de la Cité du Numérique à Blois (41) en contrôle d'accès.",
+    "realisations": [
+      "Installation du système Welcom'R",
+      "Mise en service",
+      "Relation directe avec le client"
+    ],
+    "resultat": "Système installé et mis en service, avec suivi client.",
+    "image": "/images/projets/cite-numerique-blois.svg",
+    "imageAlt": "Illustration du projet : Welcom'R — Cité du Numérique de Blois"
+  },
+  {
+    "slug": "google",
+    "titre": "Changement du contrôle d'accès — Google",
+    "annee": 2025,
+    "resume": "Remplacement du système de contrôle d'accès pour Google.",
+    "tags": [
+      "Contrôle d'accès"
+    ],
+    "technos": [
+      "Contrôle d'accès"
+    ],
+    "contexte": "Migration d'un système de contrôle d'accès existant chez Google.",
+    "realisations": [
+      "Remplacement du système de contrôle d'accès"
+    ],
+    "resultat": "Système remplacé sur site.",
+    "image": "/images/projets/google.svg",
+    "imageAlt": "Illustration du projet : Changement du contrôle d'accès — Google"
+  },
+  {
+    "slug": "alternance-imtech",
+    "titre": "Alternance — IMTECH Engineering",
+    "annee": 2022,
+    "resume": "Technicien contrôle d'accès, vidéosurveillance et interphonie, de 2022 à 2027.",
+    "tags": [
+      "Contrôle d'accès",
+      "Vidéosurveillance",
+      "Interphonie"
+    ],
+    "technos": [
+      "RJ45",
+      "Caméras IP / cloud",
+      "Interphonie"
+    ],
+    "contexte": "Alternance de plusieurs années au sein d'IMTECH Engineering.",
+    "realisations": [
+      "Installation de modules de contrôle d'accès, programmation et mise en service",
+      "Installation et câblage de caméras réseau (RJ45) ou cloud",
+      "Installation et programmation de systèmes d'interphonie"
+    ],
+    "resultat": "Polyvalence sur les trois métiers de la sûreté du bâtiment.",
+    "image": "/images/projets/alternance-imtech.svg",
+    "imageAlt": "Illustration du projet : Alternance — IMTECH Engineering"
+  }
+]
