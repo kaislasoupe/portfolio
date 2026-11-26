@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "societe-generale",
+    "titre": "Access control & intrusion detection — Société Générale",
+    "annee": 2024,
+    "resume": "Installation of access control and intrusion detection systems for the Société Générale group (Paris).",
+    "tags": [
+      "Access control",
+      "Security"
+    ],
+    "technos": [
+      "Access control",
+      "Intrusion detection"
+    ],
+    "contexte": "Site works for a Société Générale group building (Paris), alongside several trades.",
+    "realisations": [
+      "Installed access control and intrusion detection systems",
+      "Led the team on site",
+      "Coordinated with several trades"
+    ],
+    "resultat": "Project delivered with team leadership and multi-trade coordination.",
+    "image": "/images/projets/societe-generale.svg",
+    "imageAlt": "Illustration of the project: Access control & intrusion detection — Société Générale"
+  },
+  {
+    "slug": "cite-numerique-blois",
+    "titre": "Welcom'R — Cité du Numérique, Blois",
+    "annee": 2025,
+    "resume": "Installation of a Welcom'R access control system for the Cité du Numérique in Blois.",
+    "tags": [
+      "Access control",
+      "Customer relations"
+    ],
+    "technos": [
+      "Welcom'R",
+      "Access control"
+    ],
+    "contexte": "Access control fit-out of the Cité du Numérique in Blois (41).",
+    "realisations": [
+      "Installed the Welcom'R system",
+      "Commissioning",
+      "Direct customer relations"
+    ],
+    "resultat": "System installed and commissioned, with customer follow-up.",
+    "image": "/images/projets/cite-numerique-blois.svg",
+    "imageAlt": "Illustration of the project: Welcom'R — Cité du Numérique, Blois"
+  },
+  {
+    "slug": "google",
+    "titre": "Access control replacement — Google",
+    "annee": 2025,
+    "resume": "Replacement of the access control system for Google.",
+    "tags": [
+      "Access control"
+    ],
+    "technos": [
+      "Access control"
+    ],
+    "contexte": "Migration of an existing access control system at Google.",
+    "realisations": [
+      "Replaced the access control system"
+    ],
+    "resultat": "System replaced on site.",
+    "image": "/images/projets/google.svg",
+    "imageAlt": "Illustration of the project: Access control replacement — Google"
+  },
+  {
+    "slug": "alternance-imtech",
+    "titre": "Work-study — IMTECH Engineering",
+    "annee": 2022,
+    "resume": "Access control, CCTV and intercom technician, from 2022 to 2027.",
+    "tags": [
+      "Access control",
+      "CCTV",
+      "Intercom"
+    ],
+    "technos": [
+      "RJ45",
+      "IP / cloud cameras",
+      "Intercom"
+    ],
+    "contexte": "Multi-year work-study programme at IMTECH Engineering.",
+    "realisations": [
+      "Installed access control modules, programming and commissioning",
+      "Installed and cabled network (RJ45) or cloud cameras",
+      "Installed and programmed intercom systems"
+    ],
+    "resultat": "Versatility across the three building security trades.",
+    "image": "/images/projets/alternance-imtech.svg",
+    "imageAlt": "Illustration of the project: Work-study — IMTECH Engineering"
+  }
+]

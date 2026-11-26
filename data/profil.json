@@ -10,6 +10,21 @@
     "Alternant depuis 2022 chez IMTECH Engineering, je suis technicien contrôle d'accès, vidéosurveillance et interphonie : installation, programmation et mise en service de systèmes sur des sites tertiaires.",
     "Après un Bac Pro Systèmes Numériques, un BTS Électrotechnique et une Licence domotique, je prépare le Master Smart & Green Building à l'ESIEE-IT (2025-2027) pour passer du terrain à l'ingénierie du bâtiment connecté."
   ],
-  "langues": [{ "langue": "Anglais", "niveau": "A2 (élémentaire)" }, { "langue": "Français", "niveau": "langue maternelle" }],
-  "interets": ["Musculation", "Marche", "Voyages : Espagne, Irlande, îles grecques, Corse", "Rigoureux · Polyvalent · Ponctuel"]
+  "langues": [
+    {
+      "langue": "Anglais",
+      "niveau": "A2 (élémentaire)"
+    },
+    {
+      "langue": "Français",
+      "niveau": "langue maternelle"
+    }
+  ],
+  "interets": [
+    "Musculation",
+    "Marche",
+    "Voyages : Espagne, Irlande, îles grecques, Corse",
+    "Rigoureux · Polyvalent · Ponctuel"
+  ],
+  "photo": ""
 }

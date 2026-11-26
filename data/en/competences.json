@@ -1,0 +1,65 @@
+[
+  {
+    "groupe": "Mastered",
+    "items": [
+      {
+        "nom": "Excel",
+        "niveau": 3
+      },
+      {
+        "nom": "Arduino",
+        "niveau": 3
+      },
+      {
+        "nom": "ETS5 (KNX)",
+        "niveau": 3
+      },
+      {
+        "nom": "Customer relations",
+        "niveau": 3
+      }
+    ]
+  },
+  {
+    "groupe": "In progress / upcoming",
+    "items": [
+      {
+        "nom": "Python",
+        "niveau": 1
+      },
+      {
+        "nom": "C / C++",
+        "niveau": 1
+      },
+      {
+        "nom": "Building Information Modeling (BIM)",
+        "niveau": 1
+      },
+      {
+        "nom": "Team management",
+        "niveau": 1
+      },
+      {
+        "nom": "JavaScript / React / Node.js",
+        "niveau": 1
+      }
+    ]
+  },
+  {
+    "groupe": "Fieldwork",
+    "items": [
+      {
+        "nom": "Access control",
+        "niveau": 3
+      },
+      {
+        "nom": "CCTV",
+        "niveau": 3
+      },
+      {
+        "nom": "Intercom",
+        "niveau": 3
+      }
+    ]
+  }
+]
