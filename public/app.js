@@ -21,6 +21,9 @@ function timeline(etapes) {
     <span class="d">${esc(e.detail)}</span></li>`).join("")}</ol>`;
 }
 
+const githubBouton = (p) => p.github
+  ? `<a class="btn btn-ghost" href="${esc(p.github)}" target="_blank" rel="noopener">Voir mon GitHub</a>` : "";
+
 const cvBouton = (p, cls = "btn") =>
   `<a class="${cls}" href="${esc(p.cv)}" target="_blank" rel="noopener">Voir mon CV (PDF)</a>`;
 
@@ -41,7 +44,8 @@ const pages = {
       <p class="lead">${esc(p.accroche)}</p>
       <div class="btns">${cvBouton(p)}
         <a class="btn btn-ghost" href="/projets" data-link>Voir mes projets</a>
-        <a class="btn btn-ghost" href="${esc(p.cv)}" download>Télécharger le CV</a></div>
+        <a class="btn btn-ghost" href="${esc(p.cv)}" download>Télécharger le CV</a>
+        ${githubBouton(p)}</div>
       <h2>Projets récents</h2>
       <div class="grid">${projets.slice(0, 3).map(carteProjet).join("")}</div>
       <h2>Parcours</h2>${timeline(parcours)}`;
@@ -103,7 +107,7 @@ const pages = {
     const initiales = p.nom.split(" ").map((m) => m[0]).join("");
     app.innerHTML = `<div class="avatar" aria-hidden="true">${esc(initiales)}</div>
       <h1>À propos</h1>${p.apropos.map((t) => `<p>${esc(t)}</p>`).join("")}
-      <div class="btns">${cvBouton(p)}</div>
+      <div class="btns">${cvBouton(p)}${githubBouton(p)}</div>
       <h2>Langues</h2><ul>${p.langues.map((l) => `<li>${esc(l.langue)} : ${esc(l.niveau)}</li>`).join("")}</ul>
       <h2>Centres d'intérêt</h2>${pastilles(p.interets)}
       <h2>Parcours</h2>${timeline(parcours)}`;
